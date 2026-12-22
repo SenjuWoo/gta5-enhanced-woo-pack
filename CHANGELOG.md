@@ -1,5 +1,9 @@
 # Changelog
 
+## Discontinued (2026-12-22)
+
+- The pack is discontinued and its downloads were removed.
+
 ## v1.0.5 (2026-11-26)
 
 - Release assets: a new `Install.bat`; the six `WooPack-Core.7z.001` to `.006` volumes are byte-identical

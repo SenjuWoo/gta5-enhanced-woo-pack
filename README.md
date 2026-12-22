@@ -3,7 +3,7 @@
 ![GTA V Enhanced Woo Pack: the lime W mark next to the tagline 'A curated single-player modpack for GTA V Enhanced, with one drag-and-drop installer', built for Steam build 1.0.1158.13, with chips for SHVDN scripts, add-on maps, NVE + DLSS5 and Install.bat](docs/presentation/hero.png)
 
 [![CI](https://github.com/SenjuWoo/gta5-enhanced-woo-pack/actions/workflows/ci.yml/badge.svg)](https://github.com/SenjuWoo/gta5-enhanced-woo-pack/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/SenjuWoo/gta5-enhanced-woo-pack?label=release&color=53d7ff&labelColor=0d0f11)](https://github.com/SenjuWoo/gta5-enhanced-woo-pack/releases/latest)
+[![Status: discontinued](https://img.shields.io/badge/status-discontinued-ff5a5a?labelColor=0d0f11)](#install)
 [![GTA V Enhanced 1.0.1158.13](https://img.shields.io/badge/GTA%20V%20Enhanced-1.0.1158.13-a8ff3e?labelColor=0d0f11)](#compatibility)
 [![Licence: per mod](https://img.shields.io/badge/licence-per%20mod-8f9aa6?labelColor=0d0f11)](CREDITS.md)
 
@@ -11,12 +11,14 @@
 
 </div>
 
-The Woo Pack is a ready-to-play single-player mod layer for **GTA V Enhanced** on
-Steam. One download holds the script hook, ScriptHookVDotNet, the NaturalVision
+> [!IMPORTANT]
+> **This pack is discontinued.** The downloads were removed on 2026-12-22, and no new version is planned. The page stays up for its credits, mod list and uninstall steps.
+
+The Woo Pack was a ready-to-play single-player mod layer for **GTA V Enhanced** on
+Steam. One download held the script hook, ScriptHookVDotNet, the NaturalVision
 Evolved graphics overhaul with its ReShade preset, the DLSS 5 add-on, a stack of
 story-mode script mods and 14 add-on packs (mansions, interiors and an MP character overhaul), all pre-wired through
-Onigiri. Download every release volume, run `Install.bat`, launch the game. You
-bring your own copy of GTA V Enhanced; the pack never ships Rockstar's files.
+Onigiri. It needed your own copy of GTA V Enhanced; the pack never shipped Rockstar's files.
 
 ## What you get
 
@@ -49,7 +51,7 @@ No in-game screenshots are shipped here. The mark is original pack branding, not
 
 ### Steps
 
-1. Download **all** files from the [latest release](https://github.com/SenjuWoo/gta5-enhanced-woo-pack/releases/latest): every `WooPack-Core.7z.00x` volume **and** `Install.bat`. Keep them in the **same folder**.
+1. The release files are no longer available to download. If you already have them, keep every `WooPack-Core.7z.00x` volume **and** `Install.bat` in the **same folder**.
 2. Double-click `Install.bat`. It:
    - finds `Grand Theft Auto V Enhanced` through Steam's registry entry or the usual Steam folders,
    - extracts `WooPack-Core.7z.001` (7-Zip reads the other volumes),
@@ -91,7 +93,7 @@ Every author, URL and inclusion note is in [`CREDITS.md`](CREDITS.md). That file
 
 | Symptom | Fix |
 | --- | --- |
-| "Drag the game folder here" rejects the folder you dropped | Fixed in the v1.0.5 `Install.bat`; download it from the latest release. With the v1.0.4 `Install.bat`, close the window and drag the game folder **onto `Install.bat`** itself, or run `Install.bat "<game folder>"` from a command prompt. |
+| "Drag the game folder here" rejects the folder you dropped | Fixed in the v1.0.5 `Install.bat`. With the v1.0.4 `Install.bat`, close the window and drag the game folder **onto `Install.bat`** itself, or run `Install.bat "<game folder>"` from a command prompt. |
 | Game loads forever into online/MP | A broken DLC pack. Disable entries one at a time in `onigiri\common\data\dlclist.xml` (comment out `<Item>` lines). |
 | Scripts not loading | Check `ScriptHookV.log`. The pack bundles ScriptHookV `3889.0`; a build mismatch there means the game updated past `1.0.1158.13` and needs a newer ScriptHookV from [dev-c.com](https://www.dev-c.com/gta/scripthookv). |
 | Black or blank web UI in Online Vehicles Shops | Install that mod's `scaleform_web.rpf` files into `onigiri\update\x64\patch\data\cdimages\scaleform_web.rpf\`. |
